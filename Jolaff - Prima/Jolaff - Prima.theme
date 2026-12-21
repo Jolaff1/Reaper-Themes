@@ -1,0 +1,20 @@
+@description Jolaff - Prima
+@version 0.1.0
+@author Jolaff
+@provides
+  Jolaff - Prima.ReaperThemeZip
+  [lua main] Jolaff - Change tcp min h preset.lua
+  [lua main] Jolaff - Change tcp norm h preset.lua
+  [lua main] Jolaff - MCP Height.lua
+  [lua main] Jolaff - Prima - Theme adjuster.lua
+  [lua main] Jolaff - Show big fader from thin.lua
+  [lua main] Jolaff - Show list from thin.lua
+  [lua main] Jolaff - Switch unlock to lock A.lua
+  [lua main] Jolaff - Switch unlock to lock.lua
+  [lua main] Jolaff - Volume 1 down.lua
+  [lua main] Jolaff - Volume 1 up.lua
+  [lua main] Jolaff - Volume 05 down.lua
+  [lua main] Jolaff - Volume 05 up.lua
+  [lua main] Jolaff - Volume 6 down.lua
+  [lua main] Jolaff - Volume 6 up.lua
+  
