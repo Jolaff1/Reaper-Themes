@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" commit="8183bd1c7114c5fa105456233bbe812e836812d7" name="Jolaff">
+<index version="1" commit="95e2ad05c1c6108697a6fb7a4d1cf975abad9bff" name="Jolaff">
   <category name="Jolaff - Prima">
     <reapack name="Jolaff - Prima.theme" type="theme" desc="Jolaff - Prima">
       <version name="0.1.0" author="Jolaff" time="2026-12-21T00:17:28Z">
@@ -37,6 +37,25 @@
         <source main="main" type="script" file="Jolaff - Volume 6 up.lua">https://github.com/Jolaff1/Reaper-Themes/raw/8183bd1c7114c5fa105456233bbe812e836812d7/Jolaff%20-%20Prima/Jolaff%20-%20Volume%206%20up.lua</source>
         <source main="main" type="script" file="Jolaff - preset up.lua">https://github.com/Jolaff1/Reaper-Themes/raw/8183bd1c7114c5fa105456233bbe812e836812d7/Jolaff%20-%20Prima/Jolaff%20-%20preset%20up.lua</source>
         <source main="main" type="script" file="Jolaff - preset down.lua">https://github.com/Jolaff1/Reaper-Themes/raw/8183bd1c7114c5fa105456233bbe812e836812d7/Jolaff%20-%20Prima/Jolaff%20-%20preset%20down.lua</source>
+      </version>
+      <version name="0.1.2" author="Jolaff" time="2026-12-21T04:42:02Z">
+        <source file="Jolaff - Prima.ReaperThemeZip">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Prima.ReaperThemeZip</source>
+        <source main="main" type="script" file="Jolaff - Change tcp min h preset.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Change%20tcp%20min%20h%20preset.lua</source>
+        <source main="main" type="script" file="Jolaff - Change tcp norm h preset.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Change%20tcp%20norm%20h%20preset.lua</source>
+        <source main="main" type="script" file="Jolaff - MCP Height.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20MCP%20Height.lua</source>
+        <source main="main" type="script" file="Jolaff - Prima - Theme adjuster.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Prima%20-%20Theme%20adjuster.lua</source>
+        <source main="main" type="script" file="Jolaff - Show big fader from thin.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Show%20big%20fader%20from%20thin.lua</source>
+        <source main="main" type="script" file="Jolaff - Show list from thin.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Show%20list%20from%20thin.lua</source>
+        <source main="main" type="script" file="Jolaff - Switch unlock to lock A.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Switch%20unlock%20to%20lock%20A.lua</source>
+        <source main="main" type="script" file="Jolaff - Switch unlock to lock.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Switch%20unlock%20to%20lock.lua</source>
+        <source main="main" type="script" file="Jolaff - Volume 1 down.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Volume%201%20down.lua</source>
+        <source main="main" type="script" file="Jolaff - Volume 1 up.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Volume%201%20up.lua</source>
+        <source main="main" type="script" file="Jolaff - Volume 05 down.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Volume%2005%20down.lua</source>
+        <source main="main" type="script" file="Jolaff - Volume 05 up.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Volume%2005%20up.lua</source>
+        <source main="main" type="script" file="Jolaff - Volume 6 down.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Volume%206%20down.lua</source>
+        <source main="main" type="script" file="Jolaff - Volume 6 up.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20Volume%206%20up.lua</source>
+        <source main="main" type="script" file="Jolaff - preset up.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20preset%20up.lua</source>
+        <source main="main" type="script" file="Jolaff - preset down.lua">https://github.com/Jolaff1/Reaper-Themes/raw/95e2ad05c1c6108697a6fb7a4d1cf975abad9bff/Jolaff%20-%20Prima/Jolaff%20-%20preset%20down.lua</source>
       </version>
     </reapack>
   </category>
