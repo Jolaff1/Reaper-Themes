@@ -1,5 +1,5 @@
 @description Jolaff - Prima
-@version 0.1.0
+@version 0.1.1
 @author Jolaff
 @provides
   Jolaff - Prima.ReaperThemeZip
@@ -17,4 +17,5 @@
   [lua main] Jolaff - Volume 05 up.lua
   [lua main] Jolaff - Volume 6 down.lua
   [lua main] Jolaff - Volume 6 up.lua
-  
+  [lua main] Jolaff - preset up.lua
+  [lua main] Jolaff - preset down.lua
